@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profil</title>
+</head>
+<body style="background-color: green;">
+
+<center>
+   
+    <!-- ayam -->
+    <!-- Gambar profil lingkaran dengan stroke -->
+    <svg width="150" height="150">
+        <defs>
+            <clipPath id="circleClip">
+                <circle cx="75" cy="75" r="73" />
+            </clipPath>
+        </defs>
+
+        <!-- Gambar -->
+        <image 
+            href="kucing.jpg"
+            width="170"
+            height="150"
+            clip-path="url(#circleClip)" />
+
+        <!-- Stroke lingkaran -->
+        <circle 
+            cx="75"
+            cy="75"
+            r="73"
+            fill="none"
+            stroke="black"
+            stroke-width="4" />
+    </svg>
+
+    <!-- Nama -->
+    <h2>Nama Lengkap</h2>
+
+    <!-- Deskripsi -->
+    <p>Ini adalah deskripsi singkat tentang profil saya.</p>
+</center>
+
+</body>
+</html>
